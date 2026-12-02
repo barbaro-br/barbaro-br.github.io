@@ -157,7 +157,8 @@
       '[1] Supermeta (https://super-meta.tech) — SaaS + APK Android + PWA para representantes Martins.',
       '[2] RepassaZap (https://repassazap.com.br) — Automação comercial WhatsApp em Go + Evolution API.',
       '[3] SimpleCote (https://simplecote.app) — Cotações e precificação ágil para equipes comerciais.',
-      '[4] gestao-de-pedidos — Sistema de pedidos em Java/Spring Boot (open source no GitHub).',
+      '[4] Editex (https://editex-pdf.vercel.app) — Editor de PDF 100% local no navegador (MuPDF WebAssembly + OCR).',
+      '[5] gestao-de-pedidos — Sistema de pedidos em Java/Spring Boot (open source no GitHub).',
     ],
     stack: [
       'Back-end: Java 21/25, Spring Boot 4, Go, OAuth2/JWT, REST contract-first',
