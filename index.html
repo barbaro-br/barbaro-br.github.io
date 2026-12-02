@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Francisco Montalvão (barbaro-br) — Home Page · Backend &amp; SaaS</title>
+  <meta name="description" content="Portfólio de Francisco Montalvão (barbaro-br): desenvolvedor Backend (Java 25, Spring Boot 4, Go, PostgreSQL) e criador do Supermeta, RepassaZap e SimpleCote.">
+  <meta property="og:title" content="Francisco Montalvão · Home Page (Web 1.0)">
+  <meta property="og:description" content="Antes de escrever código, passei anos vendendo. Hoje construo e opero os sistemas que sustentam vendas reais em produção.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://barbaro-br.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-tema="papel">
+  <div class="pagina">
+    <!-- Barra superior estilo navegador / jornal 1998 -->
+    <header class="janela cabecalho-principal">
+      <div class="barra-titulo">
+        <span class="barra-titulo-texto">
+          <span class="icone-pasta" aria-hidden="true">■</span>
+          FRANCISCO MONTALVÃO :: HOME PAGE — HTTP://BARBARO-BR.GITHUB.IO/
+        </span>
+        <span class="botoes-janela" aria-hidden="true">
+          <span>_</span><span>□</span><span>×</span>
+        </span>
+      </div>
+
+      <div class="barra-ferramentas">
+        <div class="rotulo-tema">
+          <strong>Visual 1998:</strong>
+          <button type="button" class="btn-90 ativo" data-set-tema="papel" aria-pressed="true">📄 Papel 1998</button>
+          <button type="button" class="btn-90" data-set-tema="geocities" aria-pressed="false">🌌 GeoCities</button>
+          <button type="button" class="btn-90" data-set-tema="crt" aria-pressed="false">🖥️ CRT Verde</button>
+        </div>
+        <div class="relogio-barra" aria-live="off">
+          <span class="led-verde" aria-hidden="true"></span>
+          <span id="relogio-90">Online · MG/BR</span>
+        </div>
+      </div>
+
+      <!-- Faixa estilo marquee clássico (pausa ao passar o mouse) -->
+      <div class="faixa-marquee" aria-label="Avisos em destaque">
+        <div class="trilha-marquee">
+          <span>★ BEM-VINDO À HOME PAGE DE FRANCISCO MONTALVÃO (barbaro-br)</span>
+          <span>★ MINAS GERAIS, BRASIL</span>
+          <span>★ JAVA 25 · SPRING BOOT 4 · GO · ANGULAR 22 · POSTGRESQL 18 · ANDROID/PWA</span>
+          <span>★ CRIADOR DO SUPERMETA, REPASSAZAP &amp; SIMPLECOTE</span>
+          <span>★ "NÃO SOU DEV DE TUTORIAL — CONSTRUO SISTEMAS REAIS EM PRODUÇÃO"</span>
+          <span aria-hidden="true">★ BEM-VINDO À HOME PAGE DE FRANCISCO MONTALVÃO (barbaro-br)</span>
+          <span aria-hidden="true">★ MINAS GERAIS, BRASIL</span>
+          <span aria-hidden="true">★ JAVA 25 · SPRING BOOT 4 · GO · ANGULAR 22 · POSTGRESQL 18 · ANDROID/PWA</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Layout clássico em 2 colunas (barra lateral + conteúdo editorial) -->
+    <div class="grade-98">
+      <!-- COLUNA ESQUERDA: Retrato, Navegação, Contador e Selos 88x31 -->
+      <aside class="coluna-lateral" aria-label="Perfil e navegação">
+        <section class="janela caixa-perfil">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">PERFIL.DAT</span>
+          </div>
+          <div class="corpo-janela centro">
+            <div class="moldura-foto">
+              <img src="assets/foto.jpg" alt="Francisco Montalvão (barbaro-br)" width="190" height="190">
+            </div>
+            <h1 class="nome-perfil">Francisco Montalvão</h1>
+            <p class="apelido-perfil"><code>@barbaro-br</code> · "The Java Evangelist"</p>
+            <p class="status-disponivel">
+              <span class="led-pisca" aria-hidden="true">●</span>
+              Aberto a projetos &amp; vagas Backend
+            </p>
+            <hr class="hr-98">
+            <dl class="ficha-rapida">
+              <dt>Local:</dt><dd>Minas Gerais, BR</dd>
+              <dt>Foco:</dt><dd>Backend, APIs &amp; SaaS</dd>
+              <dt>Base:</dt><dd>Java · Spring · Go</dd>
+              <dt>Editor:</dt><dd>Neovim / IntelliJ</dd>
+              <dt>Trackers:</dt><dd><strong>0</strong> (zero)</dd>
+            </dl>
+          </div>
+        </section>
+
+        <nav class="janela" aria-label="Índice da página">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">ÍNDICE DO SITE</span>
+          </div>
+          <div class="corpo-janela">
+            <ul class="menu-98">
+              <li><a href="#sobre">» Quem sou eu</a></li>
+              <li><a href="#projetos">» Projetos em Produção</a> <span class="tag-novo">NEW!</span></li>
+              <li><a href="#stack">» Stack &amp; Arquitetura</a></li>
+              <li><a href="#trajetoria">» Vendas → Código</a></li>
+              <li><a href="#github">» Repositórios GitHub</a></li>
+              <li><a href="#prompt">» Prompt 1998 (interativo)</a></li>
+              <li><a href="#contato">» Contato &amp; Links</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <section class="janela" aria-label="Contador de visitas">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">VISITANTES</span>
+          </div>
+          <div class="corpo-janela centro">
+            <p class="pequeno">Você é o visitante nº:</p>
+            <div class="contador-led" id="contador-visitas" aria-label="Contador retrô de visitas">001998</div>
+            <p class="micro muted">Contagem local sem cookies invasivos</p>
+          </div>
+        </section>
+
+        <section class="janela" aria-label="Selos 88x31 clássicos">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">SELOS 88×31</span>
+          </div>
+          <div class="corpo-janela">
+            <div class="selos-88x31">
+              <span class="selo s-java" title="Java 25"><b>JAVA</b><i>25 LTS</i></span>
+              <span class="selo s-spring" title="Spring Boot 4"><b>SPRING</b><i>BOOT 4</i></span>
+              <span class="selo s-go" title="Go Lang"><b>GO</b><i>LANG</i></span>
+              <span class="selo s-pg" title="PostgreSQL 18"><b>PGSQL</b><i>18 DB</i></span>
+              <span class="selo s-ng" title="Angular 22 + PWA"><b>ANGULAR</b><i>PWA/APK</i></span>
+              <span class="selo s-sec" title="ECDH + AES-256-GCM + WAF"><b>CRYPTO</b><i>AES-256</i></span>
+              <span class="selo s-vim" title="Feito com Neovim"><b>NEOVIM</b><i>INSIDE</i></span>
+              <span class="selo s-html" title="HTML, CSS e JS puro"><b>HTML</b><i>PURO!</i></span>
+            </div>
+            <p class="micro muted centro sem-margem-baixo">
+              Otimizado para 800×600 e celulares modernos.
+            </p>
+          </div>
+        </section>
+      </aside>
+
+      <!-- COLUNA PRINCIPAL: Conteúdo Editorial -->
+      <main class="coluna-principal">
+        <!-- 1. QUEM SOU EU -->
+        <section id="sobre" class="janela secao">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">01 :: QUEM SOU EU (README.TXT)</span>
+          </div>
+          <div class="corpo-janela">
+            <h2 class="titulo-jornal">
+              Antes de escrever código, passei anos vendendo.<br>
+              Hoje construo os sistemas que sustentam vendas reais.
+            </h2>
+            <p class="lead">
+              Sou <strong>Francisco Montalvão</strong>, desenvolvedor de software em Minas Gerais com foco em
+              <strong>Backend (Java, Spring Boot, Go, PostgreSQL)</strong> e operação completa de produtos SaaS em
+              produção — do banco de dados versionado à mão até o aplicativo Android/PWA na mão do usuário final.
+            </p>
+            <p>
+              <strong>Não sou dev de tutorial.</strong> Os sistemas que construo rodam todos os dias para representantes
+              comerciais reais, processando carteira de clientes, pedidos em tempo real, precificação em massa de
+              planilhas, encartes em PDF, notificações Push e automações via WhatsApp — com segurança de nível bancário
+              e operação enxuta em VPS Linux.
+            </p>
+
+            <blockquote class="citacao-98">
+              "Quem já negociou cara a cara com cliente difícil no campo não tem medo de requisito mal escrito — e sabe
+              transformar dor real de negócio em código limpo que gera resultado."
+            </blockquote>
+
+            <div class="acoes-hero">
+              <a class="btn-90 primario" href="#projetos">⚡ Ver Projetos em Produção</a>
+              <a class="btn-90" href="https://www.linkedin.com/in/br-barbaro" target="_blank" rel="noopener">💼 LinkedIn</a>
+              <a class="btn-90" href="https://github.com/barbaro-br" target="_blank" rel="noopener">🐙 GitHub (@barbaro-br)</a>
+              <a class="btn-90" href="#contato">✉ Falar Comigo</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. PROJETOS EM PRODUÇÃO -->
+        <section id="projetos" class="janela secao">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">02 :: PROJETOS EM PRODUÇÃO (CASES REAIS)</span>
+          </div>
+          <div class="corpo-janela">
+            <p class="pequeno muted">
+              Sistemas construídos de ponta a ponta — modelagem, APIs, front-end, segurança, deploy automatizado e
+              suporte a usuários reais.
+            </p>
+
+            <!-- Projeto 1: Supermeta -->
+            <article class="card-projeto destaque-projeto">
+              <div class="projeto-topo">
+                <h3>🚀 Supermeta <span class="etiqueta-prod">EM PRODUÇÃO · SAAS</span></h3>
+                <a href="https://super-meta.tech" target="_blank" rel="noopener" class="link-projeto">super-meta.tech ↗</a>
+              </div>
+              <p>
+                Plataforma completa de operação e inteligência comercial para representantes Martins (Web, PWA iOS/Android
+                e APK Android assinado). Acompanha carteira de clientes, positivação ao vivo, metas, cobrança de títulos,
+                geração automática de encartes de ofertas (imagens e PDF), cotação em massa de planilhas <code>.xlsx</code>,
+                alertas Push em tempo real e gestão de planos PIX com back-office próprio.
+              </p>
+              <table class="tabela-specs">
+                <tbody>
+                  <tr>
+                    <th>Arquitetura</th>
+                    <td>Multi-tenant no Hibernate/PostgreSQL · 110+ migrations Flyway manuais · jOOQ · Filas de sync</td>
+                  </tr>
+                  <tr>
+                    <th>Stack</th>
+                    <td>Java 25 · Spring Boot 4 · PostgreSQL 18 · SQLite · Angular 22 · Capacitor 8 · PDFBox · FCM + Web Push (VAPID RFC 8291)</td>
+                  </tr>
+                  <tr>
+                    <th>Segurança</th>
+                    <td>Escudo ECDH P-256 + AES-256-GCM sobre HTTPS · JWT curto + Refresh rotativo (HttpOnly/Android Keystore) · SSL Pinning multi-CA · Cloudflare WAF · Backups AES-256</td>
+                  </tr>
+                </tbody>
+              </table>
+            </article>
+
+            <!-- Projeto 2: RepassaZap -->
+            <article class="card-projeto">
+              <div class="projeto-topo">
+                <h3>⚡ RepassaZap <span class="etiqueta-prod">EM PRODUÇÃO · SAAS</span></h3>
+                <a href="https://repassazap.com.br" target="_blank" rel="noopener" class="link-projeto">repassazap.com.br ↗</a>
+              </div>
+              <p>
+                Ferramenta SaaS voltada à comunicação comercial ágil via WhatsApp, com gestão de listas, integração com
+                Evolution API, controle de sessões e envio estruturado de ofertas e materiais para equipes de vendas.
+              </p>
+              <table class="tabela-specs">
+                <tbody>
+                  <tr>
+                    <th>Stack</th>
+                    <td>Go · PostgreSQL · Evolution API · Angular PWA · Caddy · Docker Compose</td>
+                  </tr>
+                  <tr>
+                    <th>Integração</th>
+                    <td>Compartilha conexão segura com o Supermeta evitando conflito de sessão no celular do representante</td>
+                  </tr>
+                </tbody>
+              </table>
+            </article>
+
+            <!-- Projeto 3: SimpleCote -->
+            <article class="card-projeto">
+              <div class="projeto-topo">
+                <h3>📊 SimpleCote <span class="etiqueta-status">PRODUTO COMERCIAL</span></h3>
+                <span class="pequeno muted">Cotações &amp; Precificação</span>
+              </div>
+              <p>
+                Sistema criado para simplificar cotações comerciais e comparação rápida de preços entre fornecedores,
+                eliminando retrabalho manual em planilhas e reduzindo o tempo de resposta ao cliente.
+              </p>
+              <table class="tabela-specs">
+                <tbody>
+                  <tr>
+                    <th>Stack</th>
+                    <td>Java · Spring Boot · PostgreSQL · Docker · Arquitetura orientada ao domínio</td>
+                  </tr>
+                </tbody>
+              </table>
+            </article>
+
+            <!-- Projeto 4: Gestão de Pedidos -->
+            <article class="card-projeto">
+              <div class="projeto-topo">
+                <h3>🍔 Gestão de Pedidos <span class="etiqueta-status">OPEN SOURCE</span></h3>
+                <a href="https://github.com/barbaro-br/gestao-de-pedidos" target="_blank" rel="noopener" class="link-projeto">Ver no GitHub ↗</a>
+              </div>
+              <p>
+                Sistema real de pedidos desenhado para operação de hamburgueria — modelagem relacional escrita à mão,
+                versionada com Flyway, contrato OpenAPI definido antes do código (<em>contract-first</em>) e regras de
+                domínio testadas.
+              </p>
+              <table class="tabela-specs">
+                <tbody>
+                  <tr>
+                    <th>Stack</th>
+                    <td>Java · Spring Boot · PostgreSQL · Flyway · Testes automatizados</td>
+                  </tr>
+                </tbody>
+              </table>
+            </article>
+          </div>
+        </section>
+
+        <!-- 3. STACK & ARQUITETURA -->
+        <section id="stack" class="janela secao">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">03 :: STACK TÉCNICA &amp; ENGENHARIA</span>
+          </div>
+          <div class="corpo-janela">
+            <div class="tabela-scroll">
+              <table class="tabela-98">
+                <thead>
+                  <tr>
+                    <th>Camada</th>
+                    <th>Tecnologias Principais</th>
+                    <th>Na Prática (Produção)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Back-end</strong></td>
+                    <td>Java 21/25, Spring Boot 4, Go, Spring Security, OAuth2/JWT, PDFBox</td>
+                    <td>APIs REST <em>contract-first</em>, isolamento multi-tenant, geração de PDFs/encartes, workers assíncronos</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Dados</strong></td>
+                    <td>PostgreSQL 18, SQLite, Flyway, jOOQ, JPA/Hibernate</td>
+                    <td>Schemas manuais versionados (110+ migrations), queries otimizadas, backups cifrados com teste de restore</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Front &amp; Mobile</strong></td>
+                    <td>Angular 22, TypeScript, HTML/CSS/JS puro, PWA, Capacitor 8 (Android)</td>
+                    <td>Offline-first, Service Worker, Web Push (VAPID RFC 8291), FCM nativo, build APK assinado com R8</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Infra &amp; Segurança</strong></td>
+                    <td>Linux VPS, Docker Compose, Nginx, Caddy, Cloudflare WAF, Testcontainers, Vitest</td>
+                    <td>Zero-trust no front, ECDH + AES-256-GCM, SSL Pinning, Refresh rotativo, Rate Limit em camadas, CI/testes reais</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. TRAJETÓRIA -->
+        <section id="trajetoria" class="janela secao">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">04 :: TRAJETÓRIA — DE VENDAS PARA ENGENHARIA DE SOFTWARE</span>
+          </div>
+          <div class="corpo-janela">
+            <table class="tabela-timeline">
+              <tbody>
+                <tr>
+                  <td class="ano-col"><strong>CAMPO</strong><br><span class="micro muted">Anos de vendas</span></td>
+                  <td>
+                    <strong>Representação Comercial &amp; Operação de Vendas</strong><br>
+                    Anos na linha de frente negociando pedidos, gerindo carteira de clientes, cobrando títulos e sentindo
+                    na pele os gargalos das ferramentas tradicionais de força de vendas.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="ano-col"><strong>CÓDIGO</strong><br><span class="micro muted">Base sólida</span></td>
+                  <td>
+                    <strong>Migração para Engenharia de Software (Java &amp; Backend)</strong><br>
+                    Estudo disciplinado de Ciência da Computação, bancos relacionais, Java/Spring Boot, Go, arquitetura
+                    limpa, desafios do Backend Brasil e ambiente produtivo no Neovim/Linux.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="ano-col"><strong>HOJE</strong><br><span class="micro muted">Produção real</span></td>
+                  <td>
+                    <strong>Desenvolvedor Full-Stack / Backend &amp; Criador de Produtos SaaS</strong><br>
+                    Unindo visão de negócio com engenharia pesada: projeto, desenvolvo, testo, blindo e opero
+                    <strong>Supermeta</strong>, <strong>RepassaZap</strong> e <strong>SimpleCote</strong> com usuários
+                    ativos todos os dias.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 5. GITHUB AO VIVO -->
+        <section id="github" class="janela secao">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">05 :: CÓDIGO &amp; REPOSITÓRIOS NO GITHUB (@BARBARO-BR)</span>
+          </div>
+          <div class="corpo-janela">
+            <p class="pequeno muted">
+              Repositórios públicos recentes puxados direto da API do GitHub (<a href="https://github.com/barbaro-br?tab=repositories" target="_blank" rel="noopener">ver todos ↗</a>):
+            </p>
+            <div id="lista-repos" class="lista-repos">
+              <!-- Fallback estático imediato (atualizado automaticamente via JS) -->
+              <div class="repo-item">
+                <div class="repo-topo">
+                  <a href="https://github.com/barbaro-br/dotfiles-vim_java" target="_blank" rel="noopener"><strong>dotfiles-vim_java</strong></a>
+                  <span class="tag-lang">Vim Script</span>
+                </div>
+                <p class="pequeno">Configuração leve e focada em teclado para Java &amp; Spring Boot no Vim/Neovim, com LSP e debug inteligente.</p>
+              </div>
+              <div class="repo-item">
+                <div class="repo-topo">
+                  <a href="https://github.com/barbaro-br/gestao-de-pedidos" target="_blank" rel="noopener"><strong>gestao-de-pedidos</strong></a>
+                  <span class="tag-lang">Java</span>
+                </div>
+                <p class="pequeno">Sistema de gestão de pedidos em Java/Spring Boot focado em domínio real e boas práticas de persistência.</p>
+              </div>
+              <div class="repo-item">
+                <div class="repo-topo">
+                  <a href="https://github.com/barbaro-br/loans" target="_blank" rel="noopener"><strong>loans</strong></a>
+                  <span class="tag-lang">Java</span>
+                </div>
+                <p class="pequeno">Solução para o desafio de empréstimos do Backend Brasil com regras de elegibilidade limpas e testadas.</p>
+              </div>
+              <div class="repo-item">
+                <div class="repo-topo">
+                  <a href="https://github.com/barbaro-br/backend-challenges-desafio-todo-list" target="_blank" rel="noopener"><strong>backend-challenges-desafio-todo-list</strong></a>
+                  <span class="tag-lang">Java</span>
+                </div>
+                <p class="pequeno">API REST de tarefas desenvolvida em Java 21 com Spring Boot.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. PROMPT INTERATIVO 1998 -->
+        <section id="prompt" class="janela secao">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">06 :: C:\BARBARO&gt; PROMPT INTERATIVO (EASTER EGG)</span>
+          </div>
+          <div class="corpo-janela">
+            <div class="terminal-98" id="terminal-saida" role="log" aria-live="polite">
+              <div>Microsoft(R) Barbaro-DOS Versão 98.25 · Minas Gerais, BR</div>
+              <div>Digite ou clique num comando abaixo: <code>whoami</code>, <code>projetos</code>, <code>stack</code>, <code>contato</code>, <code>clear</code></div>
+            </div>
+            <div class="terminal-botoes">
+              <button type="button" class="btn-90 pequeno" data-cmd="whoami">whoami</button>
+              <button type="button" class="btn-90 pequeno" data-cmd="projetos">projetos</button>
+              <button type="button" class="btn-90 pequeno" data-cmd="stack">stack</button>
+              <button type="button" class="btn-90 pequeno" data-cmd="contato">contato</button>
+              <button type="button" class="btn-90 pequeno" data-cmd="clear">clear</button>
+            </div>
+            <form id="terminal-form" class="terminal-input-linha">
+              <label for="terminal-cmd" class="prompt-prefixo">C:\BARBARO&gt;</label>
+              <input id="terminal-cmd" type="text" autocomplete="off" spellcheck="false" placeholder="digite um comando (ex: help) e aperte Enter">
+              <button type="submit" class="btn-90 pequeno">Executar</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- 7. CONTATO -->
+        <section id="contato" class="janela secao">
+          <div class="barra-titulo">
+            <span class="barra-titulo-texto">07 :: CONTATO &amp; LINKS OFICIAIS</span>
+          </div>
+          <div class="corpo-janela">
+            <p>
+              Quer conversar sobre uma vaga Backend/Full-Stack, um projeto SaaS ou trocar ideia sobre Java, Go e produtos
+              comerciais? Me chama por qualquer um dos canais abaixo:
+            </p>
+            <div class="contato-grade">
+              <a class="btn-90 primario" href="https://www.linkedin.com/in/br-barbaro" target="_blank" rel="noopener">
+                💼 LinkedIn · /in/br-barbaro
+              </a>
+              <a class="btn-90" href="https://github.com/barbaro-br" target="_blank" rel="noopener">
+                🐙 GitHub · /barbaro-br
+              </a>
+              <a class="btn-90" href="mailto:f.montalvao@outlook.com">
+                ✉ f.montalvao@outlook.com
+              </a>
+              <button type="button" class="btn-90" id="btn-copiar-email">
+                📋 Copiar e-mail
+              </button>
+            </div>
+            <p id="aviso-copia" class="micro ok-msg" role="status" aria-live="polite"></p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Rodapé clássico 1998 -->
+    <footer class="janela rodape-98">
+      <div class="corpo-janela centro">
+        <p class="pequeno">
+          <strong>© 1998–2026 Francisco Montalvão (barbaro-br)</strong> · Minas Gerais, Brasil
+        </p>
+        <p class="micro muted">
+          Feito à mão em HTML, CSS e JavaScript puro · Zero frameworks · Zero rastreadores · Hospedado no GitHub Pages ·
+          Última atualização: <span id="data-atualizacao">Dezembro de 2026</span> ·
+          <a href="#top">↑ Voltar ao topo</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
