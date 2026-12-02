@@ -60,7 +60,7 @@
       <aside class="coluna-lateral" aria-label="Perfil e navegação">
         <section class="janela caixa-perfil">
           <div class="barra-titulo">
-            <span class="barra-titulo-texto">PERFIL.DAT</span>
+            <span class="barra-titulo-texto">/etc/barbaro.conf</span>
           </div>
           <div class="corpo-janela centro">
             <div class="moldura-foto">
@@ -94,7 +94,7 @@
               <li><a href="#stack">» Stack &amp; Arquitetura</a></li>
               <li><a href="#trajetoria">» Vendas → Código</a></li>
               <li><a href="#github">» Repositórios GitHub</a></li>
-              <li><a href="#prompt">» Prompt 1998 (interativo)</a></li>
+              <li><a href="#prompt">» Terminal 1998 (interativo)</a></li>
               <li><a href="#contato">» Contato &amp; Links</a></li>
             </ul>
           </div>
@@ -138,7 +138,7 @@
         <!-- 1. QUEM SOU EU -->
         <section id="sobre" class="janela secao">
           <div class="barra-titulo">
-            <span class="barra-titulo-texto">01 :: QUEM SOU EU (README.TXT)</span>
+            <span class="barra-titulo-texto">01 :: QUEM SOU EU (~/README)</span>
           </div>
           <div class="corpo-janela">
             <h2 class="titulo-jornal">
@@ -239,8 +239,8 @@
             <!-- Projeto 3: SimpleCote -->
             <article class="card-projeto">
               <div class="projeto-topo">
-                <h3>📊 SimpleCote <span class="etiqueta-status">PRODUTO COMERCIAL</span></h3>
-                <span class="pequeno muted">Cotações &amp; Precificação</span>
+                <h3>📊 SimpleCote <span class="etiqueta-prod">EM PRODUÇÃO · SAAS</span></h3>
+                <a href="https://simplecote.app/" target="_blank" rel="noopener" class="link-projeto">simplecote.app ↗</a>
               </div>
               <p>
                 Sistema criado para simplificar cotações comerciais e comparação rápida de preços entre fornecedores,
@@ -402,14 +402,14 @@
           </div>
         </section>
 
-        <!-- 6. PROMPT INTERATIVO 1998 -->
+        <!-- 6. TERMINAL UNIX 1998 INTERATIVO -->
         <section id="prompt" class="janela secao">
           <div class="barra-titulo">
-            <span class="barra-titulo-texto">06 :: C:\BARBARO&gt; PROMPT INTERATIVO (EASTER EGG)</span>
+            <span class="barra-titulo-texto">06 :: barbaro@mg:~$ TERMINAL INTERATIVO (1998)</span>
           </div>
           <div class="corpo-janela">
             <div class="terminal-98" id="terminal-saida" role="log" aria-live="polite">
-              <div>Microsoft(R) Barbaro-DOS Versão 98.25 · Minas Gerais, BR</div>
+              <div>GNU/Linux 2.0.36 (tty1) · barbaro@mg · Minas Gerais, BR</div>
               <div>Digite ou clique num comando abaixo: <code>whoami</code>, <code>projetos</code>, <code>stack</code>, <code>contato</code>, <code>clear</code></div>
             </div>
             <div class="terminal-botoes">
@@ -420,7 +420,7 @@
               <button type="button" class="btn-90 pequeno" data-cmd="clear">clear</button>
             </div>
             <form id="terminal-form" class="terminal-input-linha">
-              <label for="terminal-cmd" class="prompt-prefixo">C:\BARBARO&gt;</label>
+              <label for="terminal-cmd" class="prompt-prefixo">barbaro@mg:~$</label>
               <input id="terminal-cmd" type="text" autocomplete="off" spellcheck="false" placeholder="digite um comando (ex: help) e aperte Enter">
               <button type="submit" class="btn-90 pequeno">Executar</button>
             </form>

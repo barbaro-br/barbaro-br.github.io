@@ -132,7 +132,7 @@
   }
   carregarReposGithub();
 
-  // 6. Prompt Interativo 1998 (C:\BARBARO>)
+  // 6. Terminal Unix Interativo 1998 (barbaro@mg:~$)
   const saidaEl = document.getElementById('terminal-saida');
   const formEl = document.getElementById('terminal-form');
   const inputEl = document.getElementById('terminal-cmd');
@@ -144,6 +144,8 @@
       '  projetos  -> sistemas em produção (Supermeta, RepassaZap, SimpleCote)',
       '  stack     -> principais tecnologias',
       '  contato   -> GitHub, LinkedIn e e-mail',
+      '  uname     -> info do sistema',
+      '  ls        -> listar arquivos',
       '  clear     -> limpar tela',
     ],
     whoami: [
@@ -154,7 +156,7 @@
     projetos: [
       '[1] Supermeta (https://super-meta.tech) — SaaS + APK Android + PWA para representantes Martins.',
       '[2] RepassaZap (https://repassazap.com.br) — Automação comercial WhatsApp em Go + Evolution API.',
-      '[3] SimpleCote — Cotações e precificação ágil para equipes comerciais.',
+      '[3] SimpleCote (https://simplecote.app) — Cotações e precificação ágil para equipes comerciais.',
       '[4] gestao-de-pedidos — Sistema de pedidos em Java/Spring Boot (open source no GitHub).',
     ],
     stack: [
@@ -168,19 +170,24 @@
       'GitHub:   https://github.com/barbaro-br',
       'E-mail:   f.montalvao@outlook.com',
     ],
+    uname: ['Linux barbaro-mg 2.0.36 #1 SMP Minas Gerais GNU/Linux (zero Windows aqui!)'],
+    'uname -a': ['Linux barbaro-mg 2.0.36 #1 SMP Minas Gerais GNU/Linux (zero Windows aqui!)'],
+    ls: ['README   projetos/   stack.conf   contato.txt   .vimrc'],
+    vim: ['NVIM v0.10 · -- NORMAL -- (dica: digite :q! para sair 😄)'],
+    nvim: ['NVIM v0.10 · -- NORMAL -- (dica: digite :q! para sair 😄)'],
   };
 
   function executarComando(bruto) {
     if (!saidaEl) return;
     const cmd = (bruto || '').trim().toLowerCase();
     if (!cmd) return;
-    if (cmd === 'clear' || cmd === 'cls') {
+    if (cmd === 'clear') {
       saidaEl.innerHTML = '<div>Tela limpa. Digite <code>help</code> para ver os comandos.</div>';
       return;
     }
     const linhaCmd = document.createElement('div');
     linhaCmd.className = 'terminal-linha-cmd';
-    linhaCmd.textContent = `C:\\BARBARO> ${cmd}`;
+    linhaCmd.textContent = `barbaro@mg:~$ ${cmd}`;
     saidaEl.appendChild(linhaCmd);
 
     const linhas = COMANDOS[cmd] || [
